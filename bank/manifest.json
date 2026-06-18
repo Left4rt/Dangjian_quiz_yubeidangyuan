@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-06-15",
+  "banks": [
+    {
+      "id": "set1",
+      "file": "set1.json",
+      "title": "预备党员理论考试模拟题1",
+      "enabled": true
+    },
+    {
+      "id": "set2",
+      "file": "set2.json",
+      "title": "预备党员理论考试模拟题2",
+      "enabled": true
+    },
+    {
+      "id": "set3",
+      "file": "set3.json",
+      "title": "预备党员理论考试模拟题3",
+      "enabled": true
+    },
+    {
+      "id": "set4",
+      "file": "set4.json",
+      "title": "预备党员理论考试模拟题4",
+      "enabled": true
+    },
+    {
+      "id": "set5",
+      "file": "set5.json",
+      "title": "预备党员理论考试模拟题5",
+      "enabled": true
+    },
+     {
+      "id": "set6",
+      "file": "set6.json",
+      "title": "预备党员理论考试模拟题6",
+      "enabled": true
+    },
+     {
+      "id": "set7",
+      "file": "set7.json",
+      "title": "预备党员理论考试模拟题7",
+      "enabled": true
+    },
+     {
+      "id": "set8",
+      "file": "set8.json",
+      "title": "预备党员理论考试模拟题8",
+      "enabled": true
+    },
+    {
+      "id": "set9",
+      "file": "set9.json",
+      "title": "预备党员理论考试模拟题9",
+      "enabled": true
+    },
+    {
+      "id": "set10",
+      "file": "set10.json",
+      "title": "预备党员理论考试模拟题10",
+      "enabled": true
+    },
+    {
+      "id": "set11",
+      "file": "set11.json",
+      "title": "预备党员理论考试模拟题11",
+      "enabled": true
+    },
+    {
+      "id": "set12",
+      "file": "set12.json",
+      "title": "预备党员理论考试模拟题12",
+      "enabled": true
+    },
+    {
+      "id": "set13",
+      "file": "set13.json",
+      "title": "预备党员理论考试模拟题13",
+      "enabled": true
+    },
+    {
+      "id": "set14",
+      "file": "set14.json",
+      "title": "预备党员理论考试模拟题14",
+      "enabled": true
+    }
+    ,
+    {
+      "id": "set15",
+      "file": "set15.json",
+      "title": "预备党员理论考试模拟题15",
+      "enabled": true
+    },
+    {
+      "id": "set16",
+      "file": "set16.json",
+      "title": "预备党员理论考试模拟题16",
+      "enabled": true
+    }
+  ]
+}
